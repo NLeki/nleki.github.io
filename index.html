@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#faf9f5;color:#141413}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
+<title>Nataly Lekiashvili</title>
+<meta name="description" content="AI filmmaker, creative technologist, and Creative Computing graduate — selected work in film, VR, HCI, and 3D." />
+<meta property="og:title" content="Nataly Lekiashvili — Portfolio">
+<meta property="og:description" content="Selected work in film, VR, HCI, and 3D.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nleki.github.io/">
+<meta property="og:image" content="https://nleki.github.io/images/aethera_wide.jpg">
+<link rel="canonical" href="https://nleki.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --bg:#F7F2E7;
+    --bg-alt:#EEE5D2;
+    --surface:#FFFDF8;
+    --ink:#1B1712;
+    --ink-soft:#5B5443;
+    --ink-faint:#8A8168;
+    --accent:#A9701F;
+    --accent-bright:#C98A2C;
+    --line:rgba(27,23,18,0.14);
+    --line-soft:rgba(27,23,18,0.08);
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#141109;
+      --bg-alt:#1D1911;
+      --surface:#1A160E;
+      --ink:#F3EBDA;
+      --ink-soft:#C3B79C;
+      --ink-faint:#8C816A;
+      --accent:#D9A63E;
+      --accent-bright:#F0C468;
+      --line:rgba(243,235,218,0.14);
+      --line-soft:rgba(243,235,218,0.08);
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#141109;
+    --bg-alt:#1D1911;
+    --surface:#1A160E;
+    --ink:#F3EBDA;
+    --ink-soft:#C3B79C;
+    --ink-faint:#8C816A;
+    --accent:#D9A63E;
+    --accent-bright:#F0C468;
+    --line:rgba(243,235,218,0.14);
+    --line-soft:rgba(243,235,218,0.08);
+    color-scheme: dark;
+  }
+
+  *{box-sizing:border-box;}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:'IBM Plex Sans', system-ui, sans-serif;
+    margin:0;
+    padding-left:max(20px, env(safe-area-inset-left,0px));
+    padding-right:max(20px, env(safe-area-inset-right,0px));
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;display:block;}
+  h1,h2,h3{font-family:'Fraunces', Georgia, serif; font-weight:600; letter-spacing:-0.01em; text-wrap:balance; margin:0;}
+  .eyebrow{
+    font-family:'IBM Plex Mono', monospace;
+    font-size:12.5px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--accent);
+  }
+  a{color:inherit;}
+  .wrap{max-width:1080px; margin:0 auto;}
+
+  /* ---------- NAV ---------- */
+  nav{
+    position:sticky; top:env(safe-area-inset-top,0px); z-index:50;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line-soft);
+  }
+  .nav-inner{
+    max-width:1080px; margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 0;
+  }
+  .nav-name{font-family:'Fraunces', serif; font-weight:600; font-size:17px;}
+  .nav-links{display:flex; gap:28px; font-family:'IBM Plex Mono', monospace; font-size:12.5px; letter-spacing:0.06em; text-transform:uppercase;}
+  .nav-links a{text-decoration:none; color:var(--ink-soft); transition:color .15s;}
+  .nav-links a:hover{color:var(--accent);}
+  @media (max-width:620px){ .nav-links{gap:16px;} .nav-links a:nth-child(4){display:none;} }
+
+  /* ---------- HERO ---------- */
+  .hero{padding-block:64px 48px;}
+  .hero-role{font-size:15px; color:var(--ink-soft); margin-top:18px; max-width:46ch;}
+  .hero h1{font-size:clamp(38px, 7vw, 64px); line-height:1.02; margin-top:10px;}
+  .hero h1 em{font-style:italic; color:var(--accent); font-weight:500;}
+  .hero-tags{display:flex; flex-wrap:wrap; gap:10px; margin-top:26px;}
+  .tag{
+    font-family:'IBM Plex Mono', monospace; font-size:12px; letter-spacing:0.04em;
+    border:1px solid var(--line); border-radius:100px; padding:6px 14px; color:var(--ink-soft);
+  }
+
+  /* ---------- SECTION SHELL ---------- */
+  section{padding-block:56px;}
+  .section-head{display:flex; align-items:baseline; justify-content:space-between; gap:20px; margin-bottom:32px; border-bottom:1px solid var(--line); padding-bottom:18px;}
+  .section-head h2{font-size:clamp(26px,4vw,34px);}
+  .section-num{font-family:'IBM Plex Mono', monospace; font-size:13px; color:var(--ink-faint);}
+
+  /* ---------- ABOUT ---------- */
+  .about-grid{display:grid; grid-template-columns:1.3fr 1fr; gap:48px;}
+  .about-grid p{font-size:16px; color:var(--ink-soft); max-width:56ch;}
+  .about-grid p + p{margin-top:16px;}
+  .fact-list{display:flex; flex-direction:column; gap:16px; border-left:1px solid var(--line); padding-left:22px;}
+  .fact-list div{display:flex; flex-direction:column; gap:3px;}
+  .fact-label{font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.1em; text-transform:uppercase; color:var(--ink-faint);}
+  .fact-value{font-size:15px;}
+  @media (max-width:760px){ .about-grid{grid-template-columns:1fr;} }
+
+  /* ---------- FEATURED (AETHERA) ---------- */
+  .feature-card{
+    background:var(--surface); border:1px solid var(--line); border-radius:4px; overflow:hidden;
+  }
+  .feature-media{position:relative; aspect-ratio:16/9; overflow:hidden; background:var(--bg-alt);}
+  .feature-media img{width:100%; height:100%; object-fit:cover;}
+  .feature-badge{
+    position:absolute; top:16px; left:16px;
+    font-family:'IBM Plex Mono', monospace; font-size:11px; letter-spacing:0.08em; text-transform:uppercase;
+    background:rgba(20,17,9,0.72); color:#F0C468; border:1px solid rgba(240,196,104,0.4);
+    padding:6px 12px; border-radius:100px;
+  }
+  .feature-body{padding:28px 30px 32px;}
+  .feature-body h3{font-size:26px; margin-bottom:8px;}
+  .feature-body p{color:var(--ink-soft); max-width:62ch; font-size:15px;}
+  .feature-strip{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line);}
+  .feature-strip img{width:100%; height:180px; object-fit:cover;}
+  @media (max-width:620px){ .feature-strip{grid-template-columns:1fr;} }
+
+  /* ---------- PROJECTS ---------- */
+  .project{
+    border-top:1px solid var(--line);
+    padding-block:40px;
+    display:grid; grid-template-columns:280px 1fr; gap:36px;
+  }
+  .project:last-child{padding-bottom:8px;}
+  @media (max-width:760px){ .project{grid-template-columns:1fr; gap:20px;} }
+  .project-info h3{font-size:22px; margin-top:8px;}
+  .project-meta{font-family:'IBM Plex Mono', monospace; font-size:11.5px; letter-spacing:0.08em; text-transform:uppercase; color:var(--ink-faint); margin-top:10px;}
+  .project-info p{color:var(--ink-soft); font-size:14.5px; margin-top:14px;}
+  .shot-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:8px;}
+  .shot-grid img{
+    width:100%; aspect-ratio:4/3; object-fit:cover; border-radius:2px;
+    border:1px solid var(--line-soft); cursor:zoom-in; transition:opacity .15s;
+  }
+  .shot-grid img:hover{opacity:0.85;}
+  .shot-grid.cols-2{grid-template-columns:repeat(2, 1fr);}
+  @media (max-width:520px){ .shot-grid{grid-template-columns:repeat(2, 1fr);} }
+
+  /* ---------- LIGHTBOX ---------- */
+  #lightbox{
+    position:fixed; inset:0; background:rgba(10,8,4,0.92);
+    display:none; align-items:center; justify-content:center; z-index:100; padding:24px;
+  }
+  #lightbox.open{display:flex;}
+  #lightbox img{max-width:100%; max-height:90vh; border-radius:2px;}
+  #lightbox-close{position:absolute; top:20px; right:24px; color:#F3EBDA; font-family:'IBM Plex Mono',monospace; font-size:13px; letter-spacing:0.08em; text-transform:uppercase; background:none; border:1px solid rgba(243,235,218,0.4); border-radius:100px; padding:8px 16px; cursor:pointer;}
+
+  /* ---------- CONTACT ---------- */
+  .contact{
+    background:var(--ink); color:var(--bg);
+    border-radius:6px; padding:44px 36px; text-align:left;
+    display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:24px;
+  }
+  :root[data-theme="dark"] .contact, @media (prefers-color-scheme:dark){ .contact{ } }
+  .contact h2{color:var(--bg); font-size:clamp(26px,4vw,36px); max-width:20ch;}
+  .contact-links{display:flex; flex-direction:column; gap:10px; font-family:'IBM Plex Mono', monospace; font-size:14px;}
+  .contact-links a{text-decoration:none; border-bottom:1px solid rgba(247,242,231,0.35); padding-bottom:2px;}
+  .contact-links a:hover{border-color:var(--accent-bright); color:var(--accent-bright);}
+
+  footer{padding-block:32px 48px; color:var(--ink-faint); font-size:12.5px; font-family:'IBM Plex Mono', monospace; text-align:center;}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <div class="nav-name">Nataly Lekiashvili</div>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#aethera">Aethera</a>
+      <a href="#work">Coursework</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Portfolio — 2026</div>
+    <h1>Filmmaker by craft,<br>engineer by <em>habit</em>.</h1>
+    <p class="hero-role">AI Filmmaker &amp; Creative Technologist — Creative Computing, Goldsmiths, University of London. I direct generative film and build the interactive systems around it: VR experiences, HCI prototypes, and 3D pipelines.</p>
+    <div class="hero-tags">
+      <span class="tag">Generative Film</span>
+      <span class="tag">UX / HCI</span>
+      <span class="tag">Virtual Reality</span>
+      <span class="tag">3D &amp; Animation</span>
+      <span class="tag">Front-End Dev</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-head">
+      <h2>About</h2>
+      <span class="section-num">01</span>
+    </div>
+    <div class="about-grid">
+      <div>
+        <p>I'm a Creative Computing graduate from Goldsmiths, University of London (2026), working at the point where filmmaking meets software. My practice runs the full pipeline of a generative production — prompting and generation, compositing, sound design, and distribution — alongside the interaction design and front-end work that makes creative tools usable.</p>
+        <p>My degree work spans virtual reality, human-computer interaction, and 3D modeling &amp; animation, each treated as a filmmaking problem as much as a technical one: how does someone move through a space, understand an interface, or read a character's intent.</p>
+      </div>
+      <div class="fact-list">
+        <div>
+          <span class="fact-label">Based</span>
+          <span class="fact-value">London, UK</span>
+        </div>
+        <div>
+          <span class="fact-label">Education</span>
+          <span class="fact-value">BSc Creative Computing, Goldsmiths — 2026</span>
+        </div>
+        <div>
+          <span class="fact-label">Focus</span>
+          <span class="fact-value">Generative film, VR/HCI, 3D &amp; animation</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="aethera">
+    <div class="section-head">
+      <h2>Featured — Aethera</h2>
+      <span class="section-num">02</span>
+    </div>
+    <div class="feature-card">
+      <div class="feature-media">
+        <img src="images/aethera_hero.jpg" alt="Still from Aethera — The Signal">
+      </div>
+      <div class="feature-body">
+        <h3>Aethera — The Signal</h3>
+        <p>A generative short film I wrote, directed, and produced from concept through final cut — an ensemble science-fiction story following a research team's first contact with a signal from beyond the solar system. Built entirely with generative video, image, and audio tools, with a full continuity bible covering eight principal characters and every major location across London, a research facility, and the spacecraft Celestia.</p>
+        <p><a href="https://youtu.be/QLyGVroQCfU" target="_blank" rel="noopener">Watch the film ↗</a></p>
+      </div>
+      <div class="feature-strip">
+        <img src="images/aethera_wide.jpg" alt="Aethera — the planet, city exterior">
+        <img src="images/aethera_portrait.jpg" alt="Aethera — Nataly Barone, lead character">
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="section-head">
+      <h2>Coursework &amp; Projects</h2>
+      <span class="section-num">03</span>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">Final Project</span>
+        <h3>UniBridge</h3>
+        <div class="project-meta">Creative Computing · Goldsmiths</div>
+        <p>An HCI app prototype designed to help students navigate university life — lectures, library resources, and personal progress tracking in one place. Built through iterative user research and testing, and delivered as a working interactive prototype alongside a short academic paper and exhibition poster.</p>
+      </div>
+      <div class="shot-grid">
+        <img src="images/unibridge_poster.jpg" alt="UniBridge exhibition poster" onclick="openLightbox(this.src)">
+        <img src="images/unibridge_home.jpg" alt="UniBridge home screen" onclick="openLightbox(this.src)">
+        <img src="images/unibridge_lectures.jpg" alt="UniBridge lectures screen" onclick="openLightbox(this.src)">
+        <img src="images/unibridge_library.jpg" alt="UniBridge library screen" onclick="openLightbox(this.src)">
+        <img src="images/unibridge_progress.jpg" alt="UniBridge progress screen" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">Group &amp; Solo Project</span>
+        <h3>Designing Intuitive User Experiences in VR</h3>
+        <div class="project-meta">Virtual Reality (2025–26) · Goldsmiths</div>
+        <p>A collaborative VR project investigating what makes an interaction feel natural inside a headset — tested through a group build and a solo extension, both playable end to end and packaged as a standalone Android build.</p>
+      </div>
+      <div class="shot-grid">
+        <img src="images/vr_1.jpg" alt="VR project screen 1" onclick="openLightbox(this.src)">
+        <img src="images/vr_2.jpg" alt="VR project screen 2" onclick="openLightbox(this.src)">
+        <img src="images/vr_3.jpg" alt="VR project screen 3" onclick="openLightbox(this.src)">
+        <img src="images/vr_4.jpg" alt="VR project screen 4" onclick="openLightbox(this.src)">
+        <img src="images/vr_5.jpg" alt="VR project screen 5" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">3D &amp; Front-End</span>
+        <h3>Beanie Adventurer — 3D Character</h3>
+        <div class="project-meta">Modeling &amp; Animation · Goldsmiths</div>
+        <p>An animated 3D character used in Student Timer, a study-focused Pomodoro app built with vanilla HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="shot-grid cols-2">
+        <img src="images/character3d_1.jpg" alt="3D character render, wide shot" onclick="openLightbox(this.src)">
+        <img src="images/character3d_3.jpg" alt="3D character render, detail" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">Solo Project</span>
+        <h3>Fun ChessGame</h3>
+        <div class="project-meta">Games / Interactive Systems · Goldsmiths</div>
+        <p>A fully playable browser chess game built from scratch — full rule logic, turn tracking, move highlighting, and player accounts, wrapped in a playful audio-visual presentation.</p>
+      </div>
+      <div class="shot-grid cols-2">
+        <img src="images/game_1.jpg" alt="Fun ChessGame board" onclick="openLightbox(this.src)">
+        <img src="images/game_2.jpg" alt="Fun ChessGame move states" onclick="openLightbox(this.src)">
+        <img src="images/game_3.jpg" alt="Fun ChessGame play screen with characters" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">Group Project</span>
+        <h3>Group Chat UI Evaluation</h3>
+        <div class="project-meta">Interaction Design · Goldsmiths</div>
+        <p>A heuristic evaluation and redesign of a group messaging interface, working from storyboards and usability principles through to a final design critique.</p>
+      </div>
+      <div class="shot-grid cols-2">
+        <img src="images/interaction_1.jpg" alt="Interaction design evaluation screen" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">UI/UX Design</span>
+        <h3>Mobile Shopping App</h3>
+        <div class="project-meta">Figma · UX/UI Design</div>
+        <p>A complete mobile commerce flow designed end to end in Figma — home, product detail, checkout, and order confirmation — built to real iPhone dimensions with attention to form structure and purchase-flow clarity.</p>
+      </div>
+      <div class="shot-grid cols-2">
+        <img src="images/shopping_app_1.jpg" alt="Mobile shopping app UI flow: home, product, checkout, confirmation" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+    <div class="project">
+      <div class="project-info">
+        <span class="eyebrow">Early Coursework — Year 1</span>
+        <h3>Dream Traveler</h3>
+        <div class="project-meta">Front-End Web Development · Goldsmiths</div>
+        <p>A travel-booking website built from scratch in HTML/CSS — a multi-page site with a search interface and destination guides across Asia and Europe. One of my first front-end projects, kept here to show where the line started.</p>
+      </div>
+      <div class="shot-grid cols-2">
+        <img src="images/dreamtraveler_1.jpg" alt="Dream Traveler website, destinations page" onclick="openLightbox(this.src)">
+      </div>
+    </div>
+
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Let's make something.</h2>
+      <div class="contact-links">
+        <a href="mailto:nleki@outlook.com">nleki@outlook.com</a>
+        <a href="https://www.linkedin.com/in/nataly-lekiashvili-b13699144/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>Nataly Lekiashvili — 2026</footer>
+</main>
+
+<div id="lightbox" onclick="closeLightbox()">
+  <button id="lightbox-close" onclick="closeLightbox(event)">Close ✕</button>
+  <img id="lightbox-img" src="" alt="Expanded view">
+</div>
+
+<script>
+  function openLightbox(src){
+    var lb = document.getElementById('lightbox');
+    document.getElementById('lightbox-img').src = src;
+    lb.classList.add('open');
+  }
+  function closeLightbox(e){
+    if(e) e.stopPropagation();
+    document.getElementById('lightbox').classList.remove('open');
+  }
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeLightbox();
+  });
+</script>
+
+</body></html>
